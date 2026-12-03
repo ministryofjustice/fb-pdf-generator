@@ -25,7 +25,7 @@ group :development, :test do
   gem 'rspec-rails', '~> 7.0.2'
   gem 'rubocop'
   gem 'rubocop-rspec'
-  gem 'webmock'
+  gem 'webmock', '>= 3.26.3'
 end
 
 group :development do
