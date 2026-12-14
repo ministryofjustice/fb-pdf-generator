@@ -3,7 +3,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby file: '.ruby-version'
 
-gem 'httparty', '~> 0.24.0'
+gem 'httparty', '~> 0.25.1'
 gem 'jwt', '~> 2.7'
 gem 'ostruct'
 gem 'pdfkit', '~> 0.8.7'
