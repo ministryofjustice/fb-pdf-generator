@@ -22,7 +22,7 @@ group :development, :test do
   gem 'pry-remote'
   gem 'readline'
   gem 'rspec_junit_formatter'
-  gem 'rspec-rails', '~> 7.0.2'
+  gem 'rspec-rails', '~> 8.1.0'
   gem 'rubocop'
   gem 'rubocop-rspec'
   gem 'webmock'
